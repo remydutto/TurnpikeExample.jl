@@ -9,12 +9,12 @@ please see the user guide: https://github.com/orgs/control-toolbox/discussions/6
 The TurnpikeExample.jl repo is part of the [control-toolbox ecosystem](https://github.com/control-toolbox).
 
 | **Category** | **Badge** |
-|-----------------------|-----------|
+|:----------------------|:----------|
 | **Documentation** | [![Stable Docs](https://img.shields.io/badge/docs-stable-blue.svg)](https://remydutto.github.io/TurnpikeExample.jl/stable/) [![Dev Docs](https://img.shields.io/badge/docs-dev-8A2BE2.svg)](https://remydutto.github.io/TurnpikeExample.jl/dev/) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/remydutto/TurnpikeExample.jl) |
 | **CI / Build** | [![Build Status](https://github.com/remydutto/TurnpikeExample.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/remydutto/TurnpikeExample.jl/actions/workflows/CI.yml?query=branch%3Amain) |
 | **Test Coverage** | [![Coverage](https://codecov.io/gh/remydutto/TurnpikeExample.jl/branch/main/graph/badge.svg)](https://codecov.io/gh/remydutto/TurnpikeExample.jl) |
 | **Release / Version** | [![Release](https://img.shields.io/github/v/release/remydutto/TurnpikeExample.jl.svg)](https://github.com/remydutto/TurnpikeExample.jl/releases) |
-| **License** | [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/remydutto/TurnpikeExample.jl/blob/master/LICENSE) |
+| **License** | [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/remydutto/TurnpikeExample.jl/blob/main/LICENSE) |
 | **Code Style / Quality** | [![Code Style: Blue](https://img.shields.io/badge/code%20style-blue-4495d1.svg)](https://github.com/JuliaDiff/BlueStyle) [![Aqua.jl](https://raw.githubusercontent.com/JuliaTesting/Aqua.jl/master/badge.svg)](https://github.com/JuliaTesting/Aqua.jl) |
 
 ## About control-toolbox
@@ -32,7 +32,7 @@ The **control-toolbox** ecosystem brings together <a href="https://julialang.org
   </a>
 </p>
 
-- Complementing it, [OptimalControlProblems.jl](https://github.com/control-toolbox/OptimalControlProblems.jl) offers a curated collection of benchmark optimal control problems formulated with ODEs in Julia. Each problem is available both in the **OptimalControl** DSL and in **JuMP**, with discretised versions ready to be solved using the solver of your choice. This makes the package particularly useful for benchmarking and comparing different solution strategies.  
+- Complementing it, [OptimalControlProblems.jl](https://github.com/control-toolbox/OptimalControlProblems.jl) offers a curated collection of benchmark optimal control problems formulated with ODEs in Julia. Each problem is available in one or more modelings (**OptimalControl**, **JuMP**, **ModelingToolkit**), ready to be solved with the solver of your choice. This makes the package particularly useful for benchmarking and comparing different solution strategies.  
 
 <p align="right">
   <a href="http://control-toolbox.org/OptimalControlProblems.jl">
@@ -54,3 +54,11 @@ If you want to ask a question, feel free to start a discussion [here](https://gi
 
 >[!NOTE]
 > If you want to add an application or a package to the control-toolbox ecosystem, please follow this [set up tutorial](https://github.com/orgs/control-toolbox/discussions/65).
+
+---
+
+## Developer Resources
+
+The [ct-conventions](https://github.com/control-toolbox/ct-conventions) repository (coding rules, method, plan template) is pinned to a SemVer release tag in `AGENTS.md` ("Pinned version"). Read it from a local clone in `.ct-conventions/`, which git ignores; `AGENTS.md` gives the clone command.
+
+It is not a git submodule: `Pkg.add` on Julia 1.10 fails on a package whose tree contains one (`cannot get submodules without a working tree`). To bump it, change the tag in `AGENTS.md` (the "Pinned version" line and the clone command), then re-clone.
